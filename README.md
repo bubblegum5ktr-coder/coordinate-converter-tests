@@ -163,5 +163,11 @@ All test data is stored in `samples/` as CSV files. To add or replace test point
 ## Requirements · 依赖
 
 - Python 3.10+
-- [pyproj](https://pypi.org/project/pyproj/) (`pip install pyproj`)
-- pytest (`pip install pytest`)
+- [pyproj](https://pypi.org/project/pyproj/) — 坐标系投影转换库（`pip install pyproj`）
+- pytest — 测试框架（`pip install pytest`）
+
+---
+
+## Contributors · 贡献者
+
+- [bubblegum5ktr-coder](https://github.com/bubblegum5ktr-coder)
